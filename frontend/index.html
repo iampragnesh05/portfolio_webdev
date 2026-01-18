@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WhatsApp Portfolio — PortfolioBot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Left panel (contact header / info) -->
+    <aside class="sidebar">
+      <div class="sidebar__top">
+        <div class="me">
+          <img class="avatarImg" src="./assets/pragnesh.jpg" alt="Pragnesh Shrimal" />
+            <div class="me__meta">
+                <div class="me__name">Pragnesh Shrimal</div>
+                <div class="me__status" id="sidebarStatus">Exploring AI & LLM Systems | Web Developer | Python for SEO</div>
+            </div>
+        </div>
+      </div>
+
+      <aside class="rightPanel">
+  <div class="rightPanel__card">
+    <div class="rightPanel__title">Ask me about</div>
+
+    <button class="chip" data-chip="Projects">Projects</button>
+    <button class="chip" data-chip="Skills">Skills</button>
+    <button class="chip" data-chip="Experience">Experience</button>
+    <button class="chip" data-chip="Resume">Resume</button>
+
+    <a class="resumeLink" target="_blank" rel="noopener"
+       href="https://drive.google.com/file/d/1ApV4m3l7G_F6NN5-yltLU5nEwMQWLxAD/view?usp=sharing">
+      Open Resume PDF ↗
+    </a>
+  </div>
+</aside>
+
+
+      <div class="sidebar__footer">
+        <div class="tiny">Tip: Try “Show your top 3 projects.”</div>
+      </div>
+    </aside>
+
+    <!-- Main chat panel -->
+    <main class="chat">
+      <header class="chat__header">
+        <div class="chat__contact">
+        <img class="avatarImg" src="./assets/pragnesh.jpg" alt="Pragnesh Shrimal" />
+          <div class="chat__contactMeta">
+            <div class="chat__name">Pragnesh Shrimal</div>
+            <div class="chat__lastSeen" id="lastSeen">last seen today at --:--</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="chat__body" id="chatBody" aria-live="polite">
+        <!-- messages injected by JS -->
+      </section>
+
+      <div class="typingRow" id="typingRow" hidden>
+        <div class="bubble bubble--bot typingBubble">
+          <span class="typingDots" aria-label="Bot is typing">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="bubble__time" id="typingTime">--:--</span>
+        </div>
+      </div>
+
+      <footer class="chat__composer">
+        <form id="chatForm" class="composer" autocomplete="off">
+          <input
+            id="messageInput"
+            class="composer__input"
+            type="text"
+            placeholder="Type a message"
+            maxlength="500"
+            aria-label="Message input"
+            required
+          />
+          <button class="composer__send" type="submit" aria-label="Send">
+            <!-- simple send icon -->
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M2 21l21-9L2 3v7l15 2-15 2v7z"></path>
+            </svg>
+          </button>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

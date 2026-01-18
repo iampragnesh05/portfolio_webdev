@@ -1,0 +1,216 @@
+{
+  "name": "Pragnesh Shrimal",
+  "title": "Senior Web Developer & Applied AI Engineer (Web Performance · SEO · Automation · LLM Systems)",
+  "location": "Banswara, Rajasthan, India",
+  "summary": "Senior Web Developer with 4+ years of experience building, optimizing, and scaling high-traffic websites and e-commerce platforms. Strong background in Core Web Vitals, Technical SEO, analytics automation, and CMS development, now extended into Applied AI and LLM-based systems. Experienced in designing curriculum-driven AI tutors, multimodal assistants, and data-driven tools using Python, Streamlit, and LLM APIs. Focused on building practical, production-oriented systems that improve performance, learning outcomes, and operational efficiency.",
+  "skills": {
+    "web_development": [
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "Bulma",
+      "JavaScript (Basic)",
+      "Responsive UI/UX Optimization"
+    ],
+    "cms_and_ecommerce": [
+      "Shopify (Multi-store, Custom Themes, Apps)",
+      "WordPress",
+      "Wix",
+      "OpenCart"
+    ],
+    "performance_and_seo": [
+      "Core Web Vitals (LCP, CLS, INP)",
+      "Technical SEO",
+      "Schema.org",
+      "Lighthouse",
+      "Screaming Frog"
+    ],
+    "ai_and_llm_engineering": [
+      "LLM APIs (e.g., OpenAI API)",
+      "LangChain",
+      "Retrieval-Augmented Generation (RAG)",
+      "Agent-based workflows",
+      "Prompt engineering",
+      "Tool calling"
+    ],
+    "automation_and_data": [
+      "Python",
+      "API integrations",
+      "Web scraping",
+      "SQLite",
+      "Analytics automation"
+    ],
+    "analytics_and_tracking": [
+      "Google Analytics",
+      "Google Tag Manager",
+      "Google Search Console",
+      "Microsoft Clarity"
+    ],
+    "marketing_and_tools": [
+      "Ahrefs",
+      "SEMrush",
+      "Email Marketing (Mailchimp, GetResponse)",
+      "PPC (Basic)",
+      "Social Media (Basic)"
+    ],
+    "design": [
+      "Figma",
+      "Canva"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Obbserv Pvt. Ltd.",
+      "location": "Udaipur, Rajasthan",
+      "role": "Senior Web Developer",
+      "start": "May 2024",
+      "end": "Present",
+      "highlights": [
+        "Built and optimized high-traffic websites including Lakme Salon, iDreamCareer, Wellversed, Tempsens, Obbserv AI, and Opositive.",
+        "Improved Core Web Vitals, SEO structure, and site speed, leading to higher rankings and engagement.",
+        "Enhanced Google Business Profile (GMB) and Merchant Center performance.",
+        "Designed AI-driven sales automation workflows for lead assignment, follow-ups, and reporting.",
+        "Built internal tools such as an LLMs.txt Generator to improve AI readiness and structured data clarity.",
+        "Collaborated with marketing and product teams to improve conversion-focused pages and analytics accuracy."
+      ]
+    },
+    {
+      "company": "Saevah Pvt. Ltd.",
+      "location": "Udaipur, Rajasthan",
+      "role": "Senior Technical Associate",
+      "start": "March 2022",
+      "end": "May 2024",
+      "highlights": [
+        "Built and optimized websites using Shopify, WordPress, and Wix.",
+        "Automated GA, GSC, and PageSpeed Insights reporting using Python and APIs.",
+        "Conducted technical SEO audits and implemented performance improvements.",
+        "Set up advanced Google Tag Manager configurations with eCommerce tracking.",
+        "Optimized product pages for multiple e-commerce brands.",
+        "Supported website launches with redirects, SEO validation, and tool integrations."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Learning Tutor (LLM-Based Teaching System)",
+      "one_liner": "Curriculum-driven AI tutor that teaches concepts, plans lessons, quizzes, and adapts difficulty based on mastery.",
+      "links": {
+        "url": "https://lnkd.in/gWcDhBNH"
+      },
+      "stack": [
+        "Python",
+        "Streamlit",
+        "LangChain",
+        "LLM APIs (e.g., OpenAI API)",
+        "SQLite",
+        "BM25"
+      ],
+      "highlights": [
+        "Curriculum-driven teaching (concept-first, not just Q&A).",
+        "Learns from PDFs and auto-extracts syllabus.",
+        "Plans lessons, quizzes conceptually, evaluates understanding with feedback.",
+        "Adapts difficulty based on learner mastery.",
+        "Persistent learner memory using SQLite."
+      ]
+    },
+    {
+      "name": "Multimodal AI Assistant",
+      "one_liner": "Multimodal assistant combining text, tool calling, image generation, and audio output for real workflows.",
+      "links": {
+        "url": "Local / Prototype"
+      },
+      "stack": [
+        "Python",
+        "Gradio",
+        "LLM APIs (e.g., OpenAI API)",
+        "SQL tools"
+      ],
+      "highlights": [
+        "Combines reasoning + tools + image + audio style workflows.",
+        "Executes tasks like travel planning and data queries.",
+        "Uses multiple LLM calls (reasoning → tools → image → audio)."
+      ]
+    },
+    {
+      "name": "Company Intelligence Extractor",
+      "one_liner": "Scrapes company sites and generates structured insights using LLMs in a GUI local app.",
+      "links": {
+        "url": "Internal / Learning Project"
+      },
+      "stack": [
+        "Python",
+        "Web scraping",
+        "LLM APIs",
+        "GUI (local app)"
+      ],
+      "highlights": [
+        "Scrapes multi-page company website content.",
+        "Generates structured company insights using LLMs.",
+        "Built as a GUI local app with model-selection support.",
+        "Transitioned from script to real-world usable tool."
+      ]
+    },
+    {
+      "name": "Search Results Analyzer",
+      "one_liner": "Streamlit SEO learning tool: upload keyword CSVs, fetch top organic results, export structured outputs.",
+      "links": {
+        "url": "https://lnkd.in/gsp3vnaM"
+      },
+      "stack": [
+        "Python",
+        "Streamlit",
+        "SQLite"
+      ],
+      "highlights": [
+        "GUI-based SEO learning tool built with Streamlit.",
+        "Upload keyword CSVs and fetch top organic search results.",
+        "Structured output with export functionality.",
+        "Run history stored using SQLite.",
+        "Designed around clean architecture + SEO data pipelines."
+      ]
+    },
+    {
+      "name": "Multi-Store Shopify E-commerce (Freelance)",
+      "one_liner": "Built and managed 10+ Shopify stores with custom themes, integrations, and performance + SEO improvements.",
+      "links": {
+        "urls": [
+          "https://nismaayadecor.com",
+          "https://nismaayadecor.in",
+          "https://luxuryhandicraft.com",
+          "https://luxuryhandicrafts.in"
+        ]
+      },
+      "stack": [
+        "Shopify",
+        "Custom themes",
+        "UI/UX optimization",
+        "Performance optimization",
+        "Payments/shipping/inventory integrations"
+      ],
+      "highlights": [
+        "Built and managed 4 Shopify e-commerce stores.",
+        "Custom themes, UI/UX improvements, and performance optimization.",
+        "Payments, shipping, inventory, and automation integrations.",
+        "SEO-ready architecture with improved load times."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "program": "Advanced Certificate in Digital Marketing & Communications",
+      "institute": "MICA x UpGrad",
+      "year": "2022"
+    },
+    {
+      "program": "100 Days of Code: Python Pro Bootcamp",
+      "institute": "Udemy",
+      "year": "2024"
+    }
+  ],
+  "contact": {
+    "email": "iampragnesh05@gmail.com",
+    "phone": "+91-9116955257",
+    "linkedin": "https://linkedin.com/in/iampragnesh05",
+    "resume": "https://drive.google.com/file/d/1ApV4m3l7G_F6NN5-yltLU5nEwMQWLxAD/view?usp=sharing"
+  }
+}
