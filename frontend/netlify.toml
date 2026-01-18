@@ -1,0 +1,19 @@
+# Netlify configuration file
+# This tells Netlify how to deploy your frontend
+
+[build]
+  # No build command needed - it's a static site
+  command = ""
+  # Publish the frontend directory
+  publish = "."
+
+[[redirects]]
+  # Handle SPA routing (if you add more pages later)
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build.environment]
+  # Optional: You can set environment variables here
+  # For this project, we use config.js instead
+

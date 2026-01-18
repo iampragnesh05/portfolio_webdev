@@ -98,9 +98,17 @@ class ChatResponse(BaseModel):
 # =========================
 app = FastAPI(title="PortfolioBot API (Gemini)", version="2.0.0")
 
+# CORS configuration: support wildcard or specific origin
+if FRONTEND_ORIGIN == "*":
+    # Allow all origins (development only)
+    cors_origins = ["*"]
+else:
+    # Allow specific origin(s) - split by comma if multiple
+    cors_origins = [origin.strip() for origin in FRONTEND_ORIGIN.split(",") if origin.strip()]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[FRONTEND_ORIGIN] if FRONTEND_ORIGIN != "*" else ["*"],
+    allow_origins=cors_origins,
     allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],

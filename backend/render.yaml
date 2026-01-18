@@ -1,0 +1,22 @@
+# Render configuration file
+# This file tells Render how to deploy your backend service
+
+services:
+  - type: web
+    name: whatsapp-portfolio-backend
+    runtime: docker
+    plan: free
+    region: oregon
+    branch: main
+    rootDir: backend
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false  # Set this in Render dashboard manually
+      - key: GEMINI_MODEL
+        value: gemini-3-flash-preview
+      - key: REQUEST_TIMEOUT_S
+        value: "30"
+      - key: FRONTEND_ORIGIN
+        value: https://your-site.netlify.app  # Update this after deploying frontend
+    healthCheckPath: /health
+
